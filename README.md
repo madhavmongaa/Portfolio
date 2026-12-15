@@ -1,5 +1,7 @@
 # Madhav Monga: portfolio
 
+![3D Portfolio Preview](docs/preview.png)
+
 Live at https://madhavmongaa.github.io/Portfolio/
 
 A night-time map you drive around in a Porsche 911; each project is a stop. A plain list view
